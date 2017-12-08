@@ -26,13 +26,12 @@ https://github.com/IBM/kubernetes-mongoose
 
 # Overview
 
-The pattern shows developers how they can easily configure their app to use a database for their application data.
+The pattern shows developers how they can easily configure their app to use a database for their application data. This Code Pattern is part of a bigger application. The map server will be used as a backend for a dashboard. The dashboard, using the data from the configured APIs of our server, will visualize that data and show a map to the users. The purpose of this app is so that anyone wanting to build a map for an event will be able to by just entering their data in MongoDB.
 
-When the reader has completed this journey, they will understand how to:
+When the reader has completed this Code Pattern, they will understand how to:
 
-* basic ideas of Apache serverless platform OpenWhisk
-* build distributed microservices apps
-* utilize IBM Cloud Object Storage service
+* Implement Mongoose with NodeJS
+* Serve the data with Express as APIs
 
 # Flow
 
