@@ -1,6 +1,6 @@
 # Short Name
 
-Create a Backend Server for a Map using Mongoose
+Create a Map Server using Mongoose
 
 # Short Description
 
