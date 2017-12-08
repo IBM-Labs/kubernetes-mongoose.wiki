@@ -57,4 +57,4 @@ When the reader has completed this Code Pattern, they will understand how to:
 # Links
 
 * **Node.js Code Patterns**: Enjoyed this Code Pattern? Check out our other [Node.js Code Patterns](https://developer.ibm.com/code/technologies/node-js/)
-* **Kubernetes on IBM Cloud**: Deliver your apps with the combined the power of [Kubernetes and Docker on IBM Cloud](https://www.ibm.com/cloud-computing/bluemix/containers)
+* **Mongoose**: [Mongoose](http://mongoosejs.com/) provides a straight-forward, schema-based solution to model your application data.
