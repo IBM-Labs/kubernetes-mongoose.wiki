@@ -35,6 +35,8 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Flow
 
+![Architecture](https://github.com/IBM/kubernetes-mongoose/raw/master/images/mongo-architecture.png)
+
 1. A MongoDB is set up. Compose for MongoDB is used in this pattern.
 2. User adds in mock data that matches the schema of the app.
 3. User interacts with the deployed app via its APIs
