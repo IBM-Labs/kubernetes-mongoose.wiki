@@ -12,7 +12,7 @@ Cloud
 
 # Introduction
 
-Mongoose provides an easy way to model your data with MongoDB. It connects to a MongoDB database and from there, you can configure your Node.js app to create, read, update or delete documents in the database. The express framework helps making an API quickly and easily for our Mongoose operations.
+Mongoose provides an easy way to model your data with MongoDB. It connects to a MongoDB database and from there, you can configure your Node.js app to create, read, update or delete documents in the database. The express framework helps making RESTful APIs quickly and easily for our database operations using mongoose.
 
 # Author
 
@@ -26,20 +26,20 @@ https://github.com/IBM/kubernetes-mongoose
 
 # Overview
 
-The pattern shows developers how they can easily configure their app to use a database for their application data. This Code Pattern is part of a bigger application. The map server will be used as a backend for a dashboard. The dashboard, using the data from the configured APIs of our server, will visualize that data and show a map to the users. The purpose of this app is so that anyone wanting to build a map for an event will be able to by just entering their data in MongoDB.
+The pattern shows developers how they can conveniently configure their application to use a database for their data storage. The application will be deployed in a Kubernetes platform. This Code Pattern is part of a bigger application. This application is a map server where data like booths, events, and beacons (for generating a heat map of the event) are stored. The map server will be used as a backend for a user facing dashboard. The dashboard, using the data from the configured APIs of our server, will visualize that data and show a map or floor plan to the users. This map server will also be used to generate an indoor-map in an iOS app.
 
 When the reader has completed this Code Pattern, they will understand how to:
 
 * Implement Mongoose with NodeJS
-* Serve the data with Express as APIs
+* Make RESTful APIs with database operations
 
 # Flow
 
 ![Architecture](https://github.com/IBM/kubernetes-mongoose/raw/master/images/mongo-architecture.png)
 
 1. A MongoDB is set up. Compose for MongoDB is used in this pattern.
-2. User adds in mock data that matches the schema of the app.
-3. User interacts with the deployed app via its APIs
+2. User adds in mock data that matches the schema of the models set in the application.
+3. User interacts with the deployed app via its APIs. The user can view an indoor map in SVG or PDF.
 
 # Included components
 
