@@ -55,7 +55,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Blog
 
-Link to blog http://developer.ibm.com/code/?p=28657&preview=1&_ppp=3b30bcc29c
+Link to blog http://developer.ibm.com/code/?p=28657&preview=1&_ppp=2989bdf1c6
 
 # Links
 
