@@ -57,6 +57,10 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 Link to blog http://developer.ibm.com/code/?p=28657&preview=1&_ppp=2989bdf1c6
 
+# Video
+
+Link to video https://www.youtube.com/watch?v=ZcRaV_Yo4kw
+
 # Links
 
 * **Node.js Code Patterns**: Enjoyed this Code Pattern? Check out our other [Node.js Code Patterns](https://developer.ibm.com/code/technologies/node-js/)
