@@ -35,7 +35,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Flow
 
-![Architecture](/images/mongo-architecture.png)
+![Architecture](images/mongo-architecture.png)
 
 1. A MongoDB is set up. Compose for MongoDB is used in this pattern.
 2. User adds in mock data that matches the schema of the models set in the application.
